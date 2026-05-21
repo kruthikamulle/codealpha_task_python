@@ -1,0 +1,5 @@
+Stock Portfolio
+AAPL - 3 shares
+TSLA - 2 shares
+
+Total Investment Value: $1040
